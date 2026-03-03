@@ -72,7 +72,7 @@ module XANTARES = {
   />
   <br/>
   <img
-    src="https://github-readme-streak-stats.herokuapp.com/?user=xantares-nvrdie&background=0d001a&ring=c084fc&fire=a855f7&currStreakLabel=c084fc&sideLabels=e9d5ff&dates=e9d5ff&stroke=6b21a8"
+    src="https://github-readme-streak-stats.herokuapp.com/?user=xantares-nvrdie&background=0d001a&ring=c084fc&fire=a855f7&currStreakLabel=ffffff&sideLabels=ffffff&dates=ffffff&stroke=c084fc&sideNums=ffffff&currStreakNum=ffffff"
     height="150"
   />
 </p>

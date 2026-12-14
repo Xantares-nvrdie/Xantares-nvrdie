@@ -24,7 +24,8 @@ module XANTARES = {
       "duct-taping ETL pipelines at 2 AM"
   ]
 
-  let currentFocus = Some("Convincing recruiters I'm not just an LLM wrapper")
+  let currentFocus =
+    Some("Convincing recruiters I'm not just an LLM wrapper")
 
   let stack = [
     "Bun + ElysiaJS (daily driver)",

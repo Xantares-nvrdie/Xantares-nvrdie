@@ -16,23 +16,24 @@ module XANTARES = {
   let location = "Bandung, Indonesia 🇮🇩"
 
   let interests = [
-    "functions that accidentally work",
-    "side effects I swear are pure",
-    "types saving me from myself",
-    "JSON shape guessing",
-    "refactoring because vibes felt wrong",
+      "returning 200 OK with an error message inside",
+      "fixing N+1 queries by upgrading the server",
+      "race conditions that only happen in prod",
+      "caching bugs so they fail faster",
+      "blaming the dataset when accuracy drops",
+      "duct-taping ETL pipelines at 2 AM"
   ]
 
-  let currentFocus =
-    option("Understanding why my backend works (sometimes)")
+  let currentFocus = Some("Convincing recruiters I'm not just an LLM wrapper")
 
   let stack = [
-    "Node.js",
-    "Elysia.js",
-    "Fastify (sometimes)",
-    "PostgreSQL (eventually)",
-    "console.log",
-    "macOS (development)",
+    "Bun + ElysiaJS (daily driver)",
+    "Go / Gin (when latency matters)",
+    "PostgreSQL + Drizzle ORM",
+    "Python (Pandas / Scikit-learn)",
+    "Next.js (when forced to do UI)",
+    "Docker & Redis",
+    "macOS (Apple Silicon)",
   ]
 }
 ```
